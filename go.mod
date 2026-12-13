@@ -1,9 +1,9 @@
 module github.com/infoe-labs/pikvm-cli
 
-go 1.25.0
+go 1.26
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 	github.com/spf13/cobra v1.10.2
 )
